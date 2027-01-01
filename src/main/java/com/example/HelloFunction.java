@@ -22,7 +22,7 @@ public class HelloFunction {
             @HttpTrigger(
                 name = "req",
                 methods = {HttpMethod.GET},
-                authLevel = AuthorizationLevel.ANONYMOUS)
+                authLevel = AuthorizationLevel.FUNCTION)
             HttpRequestMessage<Optional<String>> request) {
         return request.createResponseBuilder(HttpStatus.OK)
                 .header("Content-Type", "application/json")
